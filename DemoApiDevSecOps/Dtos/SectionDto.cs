@@ -1,0 +1,10 @@
+﻿namespace DemoApiDevSecOps.Dtos
+{
+    public class SectionDto
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = "";
+    }
+
+    //public record SectionDto(int Id, string Name);
+}
